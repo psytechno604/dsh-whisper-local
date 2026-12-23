@@ -5,6 +5,12 @@
   "type": "module",
   "private": true,
   "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",

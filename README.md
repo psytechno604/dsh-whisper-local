@@ -22,6 +22,7 @@ MIT. См. [LICENSE](LICENSE).
 ```bash
 brew install whisper-cpp
 ./scripts/install.sh
+npm test
 ```
 
 Скрипт скачает модель, создаст словарь, установит LaunchAgent и запустит сервис на `127.0.0.1:18797`.

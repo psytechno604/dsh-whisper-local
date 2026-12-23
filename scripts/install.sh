@@ -20,6 +20,9 @@ mkdir -p "$MODEL_DIR" "$LOG_DIR" "$CONFIG_DIR" "$AGENT_DIR"
 if [ ! -s "$MODEL_DIR/ggml-large-v3-turbo.bin" ]; then
   "$ROOT/scripts/download-model.sh" "$MODEL_DIR"
 fi
+if [ -s "$MODEL_DIR/ggml-large-v3-turbo.bin.sha256" ]; then
+  (cd "$MODEL_DIR" && shasum -a 256 -c ggml-large-v3-turbo.bin.sha256)
+fi
 if [ ! -s "$CONFIG_DIR/whisper-dictionary.json" ]; then
   cp "$ROOT/config/whisper-dictionary.json" "$CONFIG_DIR/whisper-dictionary.json"
 fi
