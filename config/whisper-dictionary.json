@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "terms": [
     {"canonical": "PostgreSQL", "aliases": ["постгрес", "постгресс", "постгря", "postgres"]},
     {"canonical": "Kubernetes", "aliases": ["кубернетес", "кубер", "kubernetes"]},
@@ -9,7 +9,7 @@
     {"canonical": "ECOMMPAY", "aliases": ["икомпей", "иком пей", "ecommpay"]},
     {"canonical": "FastAPI", "aliases": ["фаст апи", "фастапи", "fast api"]},
     {"canonical": "Docker", "aliases": ["докер", "docker"]},
-    {"canonical": "CI/CD", "aliases": ["си ай си ди", "ци кд", "ci cd"]},
+    {"canonical": "CI/CD", "aliases": ["си ай си ди", "ци кд", "ci cd", "ci/cd", "dropcd"]},
     {"canonical": "GitLab", "aliases": ["гитлаб", "gitlab"]},
     {"canonical": "Argo CD", "aliases": ["арго си ди", "арго cd", "argo cd"]},
     {"canonical": "Terraform", "aliases": ["терраформ", "terraform"]},
@@ -17,7 +17,7 @@
     {"canonical": "Python", "aliases": ["питон", "python"]},
     {"canonical": "Node.js", "aliases": ["нода", "nodejs", "node js"]},
     {"canonical": "React", "aliases": ["реакт", "react"]},
-    {"canonical": "API", "aliases": ["апи", "api"]},
+    {"canonical": "API", "aliases": ["апи", "api", "epci"]},
     {"canonical": "SQL", "aliases": ["эс кью эл", "sql"]},
     {"canonical": "PL/pgSQL", "aliases": ["пи эл пи джи эс кью эл", "plpgsql"]},
     {"canonical": "MLOps", "aliases": ["эм эл опс", "ml ops", "mlops"]},
