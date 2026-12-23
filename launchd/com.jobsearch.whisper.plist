@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.jobsearch.whisper</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__WHISPER_SERVER__</string>
+    <string>-m</string>
+    <string>__MODEL__</string>
+    <string>--host</string>
+    <string>127.0.0.1</string>
+    <string>--port</string>
+    <string>18797</string>
+    <string>-t</string>
+    <string>6</string>
+    <string>-l</string>
+    <string>ru</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>Nice</key>
+  <integer>5</integer>
+  <key>StandardOutPath</key>
+  <string>__LOG_DIR__/whisper.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>__LOG_DIR__/whisper.err.log</string>
+</dict>
+</plist>

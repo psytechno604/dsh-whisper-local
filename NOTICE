@@ -1,0 +1,6 @@
+This project uses:
+
+- whisper.cpp, MIT License, https://github.com/ggerganov/whisper.cpp
+- OpenAI Whisper model weights, MIT License, https://github.com/openai/whisper
+
+The model file is downloaded separately and is not part of this repository.

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "terms": [
+    {"canonical": "PostgreSQL", "aliases": ["постгрес", "постгресс", "постгря", "postgres"]},
+    {"canonical": "Kubernetes", "aliases": ["кубернетес", "кубер", "kubernetes"]},
+    {"canonical": "NestJS", "aliases": ["нест", "нест джи эс", "nest"]},
+    {"canonical": "TypeScript", "aliases": ["тайпскрипт", "тайп скрипт", "typescript"]},
+    {"canonical": "Angular", "aliases": ["ангуляр", "angular"]},
+    {"canonical": "ECOMMPAY", "aliases": ["икомпей", "иком пей", "ecommpay"]},
+    {"canonical": "FastAPI", "aliases": ["фаст апи", "фастапи", "fast api"]},
+    {"canonical": "Docker", "aliases": ["докер", "docker"]},
+    {"canonical": "CI/CD", "aliases": ["си ай си ди", "ци кд", "ci cd"]},
+    {"canonical": "GitLab", "aliases": ["гитлаб", "gitlab"]},
+    {"canonical": "Argo CD", "aliases": ["арго си ди", "арго cd", "argo cd"]},
+    {"canonical": "Terraform", "aliases": ["терраформ", "terraform"]},
+    {"canonical": "Redis", "aliases": ["редис", "redis"]},
+    {"canonical": "Python", "aliases": ["питон", "python"]},
+    {"canonical": "Node.js", "aliases": ["нода", "nodejs", "node js"]},
+    {"canonical": "React", "aliases": ["реакт", "react"]},
+    {"canonical": "API", "aliases": ["апи", "api"]},
+    {"canonical": "SQL", "aliases": ["эс кью эл", "sql"]},
+    {"canonical": "PL/pgSQL", "aliases": ["пи эл пи джи эс кью эл", "plpgsql"]},
+    {"canonical": "MLOps", "aliases": ["эм эл опс", "ml ops", "mlops"]},
+    {"canonical": "LLM", "aliases": ["эл эл эм", "llm"]},
+    {"canonical": "RAG", "aliases": ["раг", "rag"]},
+    {"canonical": "DSH", "aliases": ["ди эс эйч", "dsh"]},
+    {"canonical": "JobSearch", "aliases": ["джоб серч", "job search", "jobsearch"]}
+  ]
+}

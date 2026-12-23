@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Whisper local dictation">
+  <rect width="64" height="64" rx="14" fill="#111827"/>
+  <rect x="25" y="13" width="14" height="26" rx="7" fill="#f9fafb"/>
+  <path d="M18 33a14 14 0 0 0 28 0" fill="none" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32 47v6M25 53h14" fill="none" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M14 25h4M14 32h4M46 25h4M46 32h4" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Локальная диктовка Whisper",
+    "description": "Локальное распознавание русской речи через Whisper large-v3-turbo и технический словарь.",
+    "detail": "docs/DETAIL.md"
+  }
+}

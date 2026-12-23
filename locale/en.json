@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Whisper local dictation",
+    "description": "Local Russian speech recognition with Whisper large-v3-turbo and a technical dictionary.",
+    "detail": "docs/DETAIL.md"
+  }
+}

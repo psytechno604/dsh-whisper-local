@@ -1,0 +1,5 @@
+node_modules/
+*.log
+*.bin
+*.sha256
+.DS_Store

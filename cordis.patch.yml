@@ -1,0 +1,15 @@
+- id: speech-to-text
+  config:
+    defaultProvider: whisper-local
+    autoOrder:
+      - whisper-local
+      - deepseek-asr
+      - sensevoice-local
+- insert:
+    - id: whisper-local
+      name: 'dsh-whisper-local'
+      config:
+        baseUrl: 'http://127.0.0.1:18797'
+        language: ru
+        dictionaryPath: '~/.config/jobsearch/whisper-dictionary.json'
+        timeoutMs: 120000
